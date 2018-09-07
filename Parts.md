@@ -7,3 +7,4 @@ A list of parts in case replacements are needed.
 * Trucks: [MBS Matrix II Truck](https://www.mbs.com/parts/12201-mbs-matrix-ii-truck-system-black-1)
 * Tires + Tubes: [Innova 7" street tires](https://www.lacroixboards.com/product-page/innova-7-inch-tire)
 * Deck + Enclosure: [Lacroix Carbon Fiber Deck](https://www.lacroixboards.com/product-page/board-carbon-fiber-enclosure-prototipo)
+* Belts: [HTD 405-5M 15mm wide](https://vbeltoutlet.com/htd-405-5m-timing-belt-81-teeth.html)
