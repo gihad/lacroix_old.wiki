@@ -1,4 +1,4 @@
-A list of parts in case replacements are needed.
+## Replacements for stock parts
 
 * Remote: [Nano V2](https://diyelectricskateboard.com/collections/remote-controller/products/torqueboards-2-4ghz-nano-remote-controller)
 * Electronic Speed Controller: [VESC (Focbox)](https://buildkitboards.com/collections/speed-controllers/products/focbox)
@@ -8,3 +8,7 @@ A list of parts in case replacements are needed.
 * Tires + Tubes: [Innova 7" street tires](https://www.lacroixboards.com/product-page/innova-7-inch-tire)
 * Deck + Enclosure: [Lacroix Carbon Fiber Deck](https://www.lacroixboards.com/product-page/board-carbon-fiber-enclosure-prototipo)
 * Belts: [HTD 405-5M 15mm wide](https://vbeltoutlet.com/htd-405-5m-timing-belt-81-teeth.html)
+
+## Upgrades/Alternative Parts
+
+* Bluetooth Module: [Metr.at module](https://metr.at/shop)
