@@ -8,6 +8,7 @@
 * Tires + Tubes: [Innova 7" street tires](https://www.lacroixboards.com/product-page/innova-7-inch-tire)
 * Deck + Enclosure: [Lacroix Carbon Fiber Deck](https://www.lacroixboards.com/product-page/board-carbon-fiber-enclosure-prototipo)
 * Belts: [HTD 405-5M 15mm wide](https://vbeltoutlet.com/htd-405-5m-timing-belt-81-teeth.html)
+* Charger: [4A 42V (10s)](https://evolveskateboardsusa.com/products/super-fast-battery-charger)
 
 ## Upgrades/Alternative Parts
 
